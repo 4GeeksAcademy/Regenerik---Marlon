@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 1.8rem;
+    padding: 12px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.whatsapp-btn {
+    animation: pulse 2s infinite;
+}
+
+body {
+    line-height: 1.6;
+    background-color: rgb(201, 135, 117);
+}
+
+/* HEADER */
+header {
+    box-shadow: 0 2px 5px #f7f6f5a5;
+}
+
+nav {
+    color: #090909;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black
+
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 1000;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("DEM02/Portada.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;  
+    color: #f7f0f0; /* corregido */
+    padding-top: 2rem;
+    padding: 0 1rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* SECCIONES GENERALES */
+#nosotros,
+#marketing-digital {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#nosotros h2,
+#marketing-digital h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.nosotros-grid,
+.marketing-digital-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARDS */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* EFECTO HOVER */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* TITULOS */
+.card h3 {
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+/* TEXTO */
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.card, .galeria-card, .red-card, .testimonio-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.galeria-card:hover,
+.red-card:hover,
+.testimonio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nosotros-grid,
+    .marketing-digital-grid {
+        grid-template-columns: 1fr;
+        }
+}
+
+/* BOTÓN */
+.cta-button {
+    background-color: #ffb6fb;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 2rem;
+    text-decoration: none;
+}
+
+.cta-button:hover {
+    background-color: #fa5a5a;
+}
+
+/* SECCIÓN DISEÑOS */
+#galeria {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgb(170, 110, 95);;
+}
+
+#galeria h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.galeria-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.galeria-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.galeria-card h3 {
+    padding: 1rem;
+    color: #333;
+    font-size: 1.25rem;
+}
+
+/* REDES SOCIALES */
+#redes-sociales {
+    padding: 4rem 2rem;
+    background: rgb(201, 135, 117);
+    text-align: center;
+}
+
+#redes-sociales h2 {
+    margin-bottom: 2rem;
+}
+
+/* GRID */
+.redes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.red-card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+/* CARDS */
+.red-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.red-card:hover {
+    transform: translateY(-5px);
+}
+
+/* TEXTO */
+.red-card h3 {
+    margin-bottom: 1rem;
+    color: #0077b6;
+}
+
+.red-card p {
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+/* LINK */
+.red-card a {
+    text-decoration: none;
+    color: white;
+    background: #0077b6;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.red-card a:hover {
+    background: #005f8a;
+}
+
+/* TESTIMONIOS */
+
+#testimonios {
+    padding: 4rem 2rem;
+    background: rgb(190, 125, 110);
+    text-align: center;
+}
+
+#testimonios h2 { 
+    margin-bottom: 2rem;
+}
+
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.testimonio-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.testimonio-card p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.testimonio-card h4 {
+    color: #555;
+}
+
+.testimonio-card a {
+    margin-top: 1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: .5rem 1rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.testimonio-card a:hover {
+    background-color: #090707;
+}
+
+.precio {
+    color: #ffb6fb;
+    font-weight: bold;
+    padding: 0 1rem;
+}
+
+.descripcion {
+    padding: .5rem 1rem;
+    color: #666;
+}
+
+.galeria-card button {
+    margin: 1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: .5rem 1rem;
+    cursor: pointer;
+}
+
+.galeria-card button:hover {
+    background-color: #090707;
+}
+
+/* CONTACTO */
+#contacto {
+    background-color: rgb(201, 135, 117);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+#contacto h2 {
+    margin-bottom: 2rem;
+    text-align: center;
+    color: white;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 1rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: .8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #ffb6fb;
+    color: white;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #fa5a5a;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    text-align: center;
+    padding: 1rem;
+    background: #f5f5f5;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .disenos-grid {
+        grid-template-columns: 1fr;
+    }
+}
